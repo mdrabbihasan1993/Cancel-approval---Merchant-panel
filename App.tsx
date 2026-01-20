@@ -7,7 +7,6 @@ import {
   Search, 
   AlertCircle,
   Clock,
-  Store,
   User,
   Bot
 } from 'lucide-react';
@@ -75,6 +74,8 @@ const App: React.FC = () => {
     setRequests(updatedRequests);
     setShowReattemptModal(false);
     setSelectedRequest(null);
+    // Optionally switch to history tab to show the action taken
+    // setActiveTab('history'); 
   };
 
   const filteredRequests = useMemo(() => {
@@ -259,7 +260,7 @@ const App: React.FC = () => {
                       <span className={`inline-flex items-center px-2.5 py-1 rounded-md text-xs font-bold whitespace-nowrap ${
                         req.status === 'pending' ? '' :
                         req.status === 'cancelled' ? 'bg-red-50 text-red-700' :
-                        'bg-green-50 text-green-700'
+                        'bg-emerald-50 text-emerald-700'
                       }`}
                       style={req.status === 'pending' ? { backgroundColor: `${BRAND_COLORS.orange}15`, color: BRAND_COLORS.orange } : {}}>
                         {req.status === 'pending' ? 'Cancel Requested' :

@@ -35,6 +35,20 @@ export const INITIAL_REQUESTS: ReturnRequest[] = [
     actionBy: null
   },
   {
+    id: 'TRK-774455',
+    customerName: 'Kamal Hossain',
+    phone: '01611-223344',
+    address: 'Sector 4, Uttara, Dhaka',
+    price: '1850 BDT',
+    reason: 'Customer requested to delivery tomorrow',
+    agent: 'Delivery Man Liton',
+    date: '2025-05-18',
+    status: 'reattempt',
+    note: 'Customer er sathe kotha hoyeche, kal nibe boleche.',
+    actionBy: 'merchant',
+    actionTime: '2025-05-18 05:15 PM'
+  },
+  {
     id: 'TRK-556123',
     customerName: 'Abul Bashar',
     phone: '01811-556677',
