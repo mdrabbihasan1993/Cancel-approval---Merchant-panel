@@ -1,0 +1,5 @@
+{
+  "name": "Merchant Return Approval Module",
+  "description": "A streamlined dashboard for merchants to manage delivery return requests, featuring real-time status updates, search functionality, and reattempt management.",
+  "requestFramePermissions": []
+}
